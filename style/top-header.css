@@ -1,0 +1,118 @@
+.header {
+    position:fixed;
+    display:grid;
+    grid-template-columns: 1fr;
+    background-color: rgb(255, 255, 255);
+    width:100%;
+    top:0;
+    z-index: 100;
+    
+    
+}
+.top-header {
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    background-color:rgb(255, 255, 255);
+    height:50px;
+    border-bottom:1px solid rgb(187, 187, 187);
+   vertical-align: top; 
+
+}
+
+.location-icon {
+    width:14px;
+    margin-right:8px;
+}
+.location-p-tag {
+    font-size:15px;
+    margin-right:20px;
+}
+.location-button {
+    background-color:black;
+    color:white;
+    border-style:solid;
+    padding-left:10px;
+   
+    padding-right:10px;
+    padding-top:7px;
+    padding-bottom:7px;
+    border-radius:30px;
+    font-size:12px;
+}
+.second-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:100px;
+    background-color:rgb(255, 255, 255);
+    margin-right:150px;
+    border-bottom:1px solid gray;
+    background-color:rgb(255, 255, 255);
+    margin-left:150px;
+
+    
+    
+
+}
+.left-header {
+    background-color:rgb(255, 255, 255);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:245px;
+    height:40px;
+    
+
+}
+.left-header button {
+    border:none;
+    background-color:white;
+    
+}
+
+.right-header {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    margin-right:60px;
+
+}
+.right-header button{
+    border:none;
+    background-color:white;
+   
+}
+.Account-icon {
+    width:20px;
+    margin-right:12px;
+}
+.bucket-icon-div{
+    width:50px;
+    height:50px;
+    position:relative;
+    margin-left:50px;
+    
+   
+   
+}
+.bucket-icon{
+    width:50px
+}
+.bucket-number {
+    position: absolute;
+    bottom:15px;
+    right:22px;
+    font-size:13px;
+}
+.vertical-line {
+    margin-right:-40px;
+    margin-left:40px;
+    width:1px;
+    height:25px;
+    background-color:rgb(229, 229, 229);
+}
+
+
+
